@@ -1,0 +1,2 @@
+# NoBilgi
+EĞİTİM ODAKLI YAPIMIŞTIR!!!!
